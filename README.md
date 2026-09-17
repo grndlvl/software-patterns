@@ -163,6 +163,7 @@ Each topic includes:
 - **When to Use** - Practical guidance with decision trees
 - **Implementation** - Language-agnostic pseudocode
 - **Examples** - Complete working examples
+- **Known Uses** - Real-world framework examples
 - **Trade-offs** - Comparison tables and alternatives
 - **Summary** - Quick reference tables
 
