@@ -1,3 +1,8 @@
+---
+name: ddd
+description: "Domain-Driven Design reference based on Eric Evans' book. Use this skill when modeling complex domains, defining bounded contexts, designing aggregates, entities, value objects, domain events, repositories, or anti-corruption layers."
+---
+
 # Domain-Driven Design Skill
 
 Reference for domain modeling concepts from Eric Evans' "Domain-Driven Design: Tackling Complexity in the Heart of Software."

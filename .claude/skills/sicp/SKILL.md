@@ -1,3 +1,8 @@
+---
+name: sicp
+description: "Structure and Interpretation of Computer Programs reference based on Abelson and Sussman's book. Use this skill when applying procedural or data abstraction, recursion patterns, streams, lazy evaluation, or interpreter design."
+---
+
 # Structure and Interpretation of Computer Programs Skill
 
 Reference for fundamental programming concepts from Abelson and Sussman's "Structure and Interpretation of Computer Programs."
