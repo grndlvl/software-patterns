@@ -1,3 +1,8 @@
+---
+name: ddia
+description: "Designing Data-Intensive Applications reference based on Martin Kleppmann's book. Use this skill when designing data models, storage, replication, partitioning, transactions, consistency guarantees, stream/batch processing, or distributed reliability."
+---
+
 # Designing Data-Intensive Applications Skill
 
 Reference for distributed systems and data architecture concepts from Martin Kleppmann's "Designing Data-Intensive Applications."
